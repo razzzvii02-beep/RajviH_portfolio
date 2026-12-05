@@ -1,0 +1,1269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rajvi Hiremath — Portfolio 2026</title>
+    <meta
+      name="description"
+      content="Communication designer portfolio featuring branding, social media, poster design, and experience."
+    />
+    <meta property="og:title" content="Rajvi Hiremath — Portfolio 2026" />
+    <meta
+      property="og:description"
+      content="Communication designer portfolio featuring branding, social media, poster design, and experience."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./navigation.js"></script>
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <main
+      id="app-main"
+      class="app-root"
+      data-screen="hero"
+      data-toc-expanded="false"
+      data-active-card="none"
+    >
+      <!-- 1. HERO COVER SCREEN -->
+      <section id="hero-screen" aria-label="Portfolio Cover" class="hero-section bg-hero-dots">
+        <header class="hero-header">
+          <span class="font-display hero-meta-label">RAJVI HIREMATH</span>
+          <span class="font-display hero-meta-label">2026</span>
+        </header>
+
+        <div class="animate-hero-in hero-art-wrap">
+          <div class="hero-art-stage">
+            <img
+              src="./assets/portfolio/hero-illustration.webp"
+              alt="Illustrated PORTFOLIO lettering featuring Rajvi Hiremath resting on grass with two sleeping cats"
+              decoding="async"
+              fetchpriority="high"
+              class="hero-art-img"
+            />
+          </div>
+        </div>
+
+        <div class="hero-cta-wrap">
+          <button id="view-work-btn" type="button" class="font-display hero-cta-btn">
+            VIEW WORK
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. MAIN PORTFOLIO SCROLL EXPERIENCE -->
+      <div id="portfolio-screen" hidden>
+        <!-- TABLE OF CONTENTS -->
+        <section id="section-toc" aria-label="Table of Contents" class="toc-section">
+          <div class="toc-container">
+            <div class="toc-back-wrap">
+              <button
+                id="back-to-hero-btn"
+                type="button"
+                aria-label="Back to cover page"
+                class="font-display toc-back-btn"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  class="toc-back-icon"
+                >
+                  <path d="m12 19-7-7 7-7" />
+                  <path d="M19 12H5" />
+                </svg>
+                BACK
+              </button>
+            </div>
+
+            <div class="toc-layout-grid">
+              <!-- Left Column: Banner + Metallic Slot + Pull-out Roll -->
+              <div class="toc-left-col">
+                <div class="toc-title-banner">
+                  <h1 class="font-display toc-title-text">TABLE OF CONTENTS</h1>
+                </div>
+
+                <!-- Mobile Sideways Navigation Bar -->
+                <nav aria-label="Mobile portfolio navigation" class="toc-mobile-nav">
+                  <div class="toc-mobile-slot">
+                    <button
+                      type="button"
+                      data-toc-toggle
+                      data-toc-slot="mobile"
+                      aria-expanded="false"
+                      aria-label="Expand table of contents bar"
+                      class="toc-mobile-slot-btn"
+                    ></button>
+                  </div>
+
+                  <div class="toc-mobile-track">
+                    <div class="toc-mobile-strip">
+                      <button
+                        type="button"
+                        data-toc-select="about"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-mobile-ticket"
+                      >
+                        <span class="font-display toc-mobile-ticket-label">ABOUT ME</span>
+                        <span class="font-display toc-mobile-ticket-num">01</span>
+                      </button>
+                      <button
+                        type="button"
+                        data-toc-select="projects"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-mobile-ticket"
+                      >
+                        <span class="font-display toc-mobile-ticket-label">PROJECTS</span>
+                        <span class="font-display toc-mobile-ticket-num">02</span>
+                      </button>
+                      <button
+                        type="button"
+                        data-toc-select="exp"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-mobile-ticket"
+                      >
+                        <span class="font-display toc-mobile-ticket-label">EXP</span>
+                        <span class="font-display toc-mobile-ticket-num">03</span>
+                      </button>
+                      <button
+                        type="button"
+                        data-toc-select="contact"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-mobile-ticket"
+                      >
+                        <span class="font-display toc-mobile-ticket-label">CONTACT</span>
+                        <span class="font-display toc-mobile-ticket-num">04</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        data-toc-toggle
+                        class="font-display toc-mobile-toggle-tab"
+                      >
+                        CLICK TO VIEW
+                      </button>
+                    </div>
+                  </div>
+                </nav>
+
+                <!-- Desktop Vertical Pull-Down Roll -->
+                <div class="toc-desktop-nav">
+                  <div class="toc-desktop-slot">
+                    <button
+                      type="button"
+                      data-toc-toggle
+                      data-toc-slot="desktop"
+                      aria-expanded="false"
+                      aria-label="Expand table of contents roll"
+                      class="toc-desktop-slot-btn"
+                    ></button>
+                  </div>
+
+                  <div class="toc-desktop-clip">
+                    <div class="toc-desktop-strip">
+                      <button
+                        type="button"
+                        data-toc-select="about"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-desktop-ticket"
+                      >
+                        <span class="font-display toc-desktop-ticket-label align-end">
+                          ABOUT ME
+                        </span>
+                        <span class="font-display toc-desktop-ticket-num align-end">
+                          01
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        data-toc-select="projects"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-desktop-ticket"
+                      >
+                        <span class="font-display toc-desktop-ticket-label align-start">
+                          PROJECTS
+                        </span>
+                        <span class="font-display toc-desktop-ticket-num align-start">
+                          02
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        data-toc-select="exp"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-desktop-ticket"
+                      >
+                        <span class="font-display toc-desktop-ticket-label align-end">
+                          EXP
+                        </span>
+                        <span class="font-display toc-desktop-ticket-num align-end">
+                          03
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        data-toc-select="contact"
+                        aria-pressed="false"
+                        class="bg-ticket-dots toc-desktop-ticket"
+                      >
+                        <span class="font-display toc-desktop-ticket-label align-start">
+                          CONTACT
+                        </span>
+                        <span class="font-display toc-desktop-ticket-num align-start">
+                          04
+                        </span>
+                      </button>
+
+                      <button
+                        type="button"
+                        data-toc-toggle
+                        class="font-display toc-desktop-toggle-btn"
+                      >
+                        CLICK TO VIEW
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Scrapbook Cards -->
+              <div id="toc-stage" class="toc-stage">
+                <!-- Card 01: About Me -->
+                <div
+                  data-toc-panel="about"
+                  data-testid="toc-card-about"
+                  class="toc-card toc-card-about"
+                  hidden
+                >
+                  <img
+                    id="about-card-img"
+                    src="./assets/portfolio/card-about.webp"
+                    alt="About Rajvi Hiremath scrapbook card"
+                    decoding="async"
+                    loading="eager"
+                    class="toc-card-img"
+                  />
+                  <div class="about-bio-box">
+                    <p class="about-bio-p">
+                      I&apos;m <strong>Rajvi Hiremath</strong>, a
+                      <strong>communication designer</strong> who enjoys
+                      <strong>exploring ideas through visuals</strong>,
+                      <strong>experimenting with creativity</strong>, and
+                      <strong>turning thoughts into meaningful design experiences</strong>.
+                    </p>
+                    <p class="about-bio-sub">Always curious, always creating!</p>
+                  </div>
+                </div>
+
+                <!-- Card 02: Projects -->
+                <div
+                  data-toc-panel="projects"
+                  data-testid="toc-card-projects"
+                  class="toc-card"
+                  hidden
+                >
+                  <img
+                    src="./assets/portfolio/card-projects.webp"
+                    alt="Projects table of contents yellow paper card"
+                    decoding="async"
+                    loading="eager"
+                    class="toc-card-img"
+                  />
+                  <button
+                    type="button"
+                    data-jump-section="section-branding"
+                    aria-label="01 Branding — Jump to Blue Mango Cafe Branding section"
+                    class="card-hotspot"
+                    style="left: 13.5%; top: 34.5%; width: 75.5%; height: 12%"
+                  ></button>
+                  <button
+                    type="button"
+                    data-jump-section="section-social-media"
+                    aria-label="02 Social Media — Jump to From Scratch Social Media section"
+                    class="card-hotspot"
+                    style="left: 13.2%; top: 51.5%; width: 75.5%; height: 12.5%"
+                  ></button>
+                  <button
+                    type="button"
+                    data-jump-section="section-posters"
+                    aria-label="03 Posters — Jump to Posters section"
+                    class="card-hotspot"
+                    style="left: 13.5%; top: 72%; width: 75.8%; height: 12.5%; transform: rotate(-2deg)"
+                  ></button>
+                </div>
+
+                <!-- Card 03: Experience -->
+                <div
+                  data-toc-panel="exp"
+                  data-testid="toc-card-exp"
+                  class="toc-card"
+                  hidden
+                >
+                  <img
+                    src="./assets/portfolio/card-exp.webp"
+                    alt="Experience lavender paper card showing Marketing Mojito, Insyble Tech, and From Scratch"
+                    decoding="async"
+                    loading="eager"
+                    class="toc-card-img toc-card-img--selectable"
+                  />
+                  <button
+                    type="button"
+                    data-jump-section="section-experience"
+                    aria-label="View full Experience section below"
+                    class="sr-only sr-only-focusable"
+                  >
+                    Jump to Experience Section
+                  </button>
+                </div>
+
+                <!-- Card 04: Contact -->
+                <div
+                  data-toc-panel="contact"
+                  data-testid="toc-card-contact"
+                  class="toc-card"
+                  hidden
+                >
+                  <img
+                    src="./assets/portfolio/card-contact.webp"
+                    alt="Contact details blue paper card"
+                    decoding="async"
+                    loading="eager"
+                    class="toc-card-img"
+                  />
+                  <a
+                    href="tel:+917338677972"
+                    aria-label="Call +91 7338677972"
+                    class="contact-card-hotspot"
+                    style="left: 32%; top: 24%; width: 51%; height: 10.5%; transform: rotate(-2deg)"
+                  ></a>
+                  <a
+                    href="mailto:raajvihiremath@gmail.com"
+                    aria-label="Email raajvihiremath@gmail.com"
+                    class="contact-card-hotspot"
+                    style="left: 19.5%; top: 39%; width: 62%; height: 10.5%; transform: rotate(0.5deg)"
+                  ></a>
+                  <a
+                    href="https://instagram.com/rajvi.hiremath"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Open Instagram @rajvi.hiremath"
+                    class="contact-card-hotspot"
+                    style="left: 18%; top: 53.5%; width: 54%; height: 10.5%; transform: rotate(-1deg)"
+                  ></a>
+                  <a
+                    href="https://in.it/60sV6uWdj"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Open Pinterest https://in.it/60sV6uWdj"
+                    class="contact-card-hotspot"
+                    style="left: 22%; top: 69%; width: 61%; height: 10.5%; transform: rotate(-0.6deg)"
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BRANDING SECTION -->
+        <section
+          id="section-branding"
+          aria-label="Branding — Blue Mango Cafe"
+          class="bg-dot-paper branding-section"
+        >
+          <div class="branding-inner">
+            <div class="branding-header">
+              <div class="branding-brand-row">
+                <img
+                  src="./assets/portfolio/blue-mango-badge.png"
+                  alt="Blue Mango Cafe circular logo"
+                  loading="lazy"
+                  decoding="async"
+                  class="branding-badge-img"
+                />
+                <h2 class="font-display branding-title">
+                  Blue Mango<br />Cafe
+                </h2>
+              </div>
+
+              <div class="branding-banner">
+                <span class="font-display branding-banner-text">BRANDING</span>
+              </div>
+            </div>
+
+            <div class="branding-showcase-grid">
+              <!-- Cream Icon Anatomy Card -->
+              <div class="branding-anatomy-card">
+                <div class="branding-anatomy-row">
+                  <div class="branding-callout-left">
+                    <p class="branding-callout-text">
+                      The bean-inspired form represents the café&apos;s core offering - quality
+                      coffee and comforting daily rituals. Its soft, rounded shape conveys warmth,
+                      familiarity, and approachability.
+                    </p>
+                    <svg
+                      width="56"
+                      height="58"
+                      viewBox="0 0 64 64"
+                      fill="none"
+                      aria-hidden="true"
+                      class="branding-leader-svg branding-leader-svg--bent"
+                    >
+                      <path
+                        d="M0 4H26L62 60"
+                        stroke="#286F83"
+                        stroke-width="0.9"
+                        stroke-opacity="0.7"
+                      />
+                    </svg>
+                  </div>
+
+                  <div class="branding-icon-col">
+                    <img
+                      src="./assets/portfolio/blue-mango-icon.png"
+                      alt="Blue Mango Cafe combined mango and coffee bean emblem"
+                      loading="lazy"
+                      decoding="async"
+                      class="branding-icon-img"
+                    />
+                    <div class="branding-icon-underline" aria-hidden="true"></div>
+                  </div>
+
+                  <div class="branding-callout-right">
+                    <svg
+                      width="48"
+                      height="2"
+                      viewBox="0 0 54 2"
+                      fill="none"
+                      aria-hidden="true"
+                      class="branding-leader-svg"
+                    >
+                      <line
+                        x1="0"
+                        y1="1"
+                        x2="54"
+                        y2="1"
+                        stroke="#286F83"
+                        stroke-width="0.9"
+                        stroke-opacity="0.7"
+                      />
+                    </svg>
+                    <p class="branding-callout-text">
+                      The mango element symbolizes freshness, vibrancy, and a playful tropical
+                      spirit. It reflects the café&apos;s bright, uplifting atmosphere and focus on
+                      feel-good experiences.
+                    </p>
+                  </div>
+                </div>
+
+                <p class="branding-bottom-callout">
+                  By merging a mango with a coffee bean, the icon visually expresses the union of
+                  freshness and comfort. It captures the brand&apos;s identity as a modern, relaxed
+                  space where everyday coffee meets a refreshing twist.
+                </p>
+              </div>
+
+              <!-- 3 Color Swatches -->
+              <div class="branding-swatches-col">
+                <button
+                  type="button"
+                  data-copy-hex="#1e6a80"
+                  aria-label="Copy color hex #1e6a80"
+                  class="branding-swatch-btn"
+                  style="background-color: #1e6a80; color: #ffffff"
+                >
+                  <span class="font-display branding-swatch-hex">#1e6a80</span>
+                </button>
+                <button
+                  type="button"
+                  data-copy-hex="#f9f5e5"
+                  aria-label="Copy color hex #f9f5e5"
+                  class="branding-swatch-btn"
+                  style="background-color: #f9f5e5; color: #1e6a80"
+                >
+                  <span class="font-display branding-swatch-hex">#f9f5e5</span>
+                </button>
+                <button
+                  type="button"
+                  data-copy-hex="#fad463"
+                  aria-label="Copy color hex #fad463"
+                  class="branding-swatch-btn"
+                  style="background-color: #fad463; color: #1e6a80"
+                >
+                  <span class="font-display branding-swatch-hex">#fad463</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Middle Row: Typography Card + Cup + Pouch -->
+            <div class="branding-middle-grid">
+              <div class="branding-type-card">
+                <div class="branding-type-top">
+                  <div>
+                    <span class="branding-type-kicker">Brand Font</span>
+                    <h3 class="font-myriad-specimen branding-type-name">Myriad Pro</h3>
+                  </div>
+
+                  <div class="font-myriad-specimen branding-type-weights">
+                    <div class="branding-type-weight-row weight-regular">
+                      <span>Regular</span><span>Aa</span>
+                    </div>
+                    <div class="branding-type-weight-row weight-italic">
+                      <span>Italic</span><span>Aa</span>
+                    </div>
+                    <div class="branding-type-weight-row weight-bold">
+                      <span>Bold</span><span>Aa</span>
+                    </div>
+                    <div class="branding-type-weight-row weight-bold-italic">
+                      <span>Bold Italic</span><span>Aa</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="font-myriad-specimen branding-type-glyphs">
+                  <div>ABCDEFGHIJKLMNOPRSTUVWXYZ</div>
+                  <div>abcdefghijklmnopqrstuvwxyz</div>
+                  <div class="tabular-nums">0123456789</div>
+                </div>
+              </div>
+
+              <div class="branding-mockup-card branding-mockup-card--cup">
+                <img
+                  src="./assets/portfolio/blue-mango-cup.jpg"
+                  alt="Blue Mango Cafe branded takeaway coffee cup mockup"
+                  loading="lazy"
+                  decoding="async"
+                  class="branding-mockup-img"
+                />
+              </div>
+
+              <div class="branding-mockup-card branding-mockup-card--pouch">
+                <img
+                  src="./assets/portfolio/blue-mango-pouch.jpg"
+                  alt="Blue Mango Cafe foil coffee pouch packaging mockup"
+                  loading="lazy"
+                  decoding="async"
+                  class="branding-mockup-img"
+                />
+              </div>
+            </div>
+
+            <p class="branding-desc">
+              Blue Mango Café is a modern, approachable coffee brand that combines the comfort of
+              everyday coffee rituals with the freshness and vibrancy of mangoes. The branding aims
+              to create a cheerful, relaxed, and welcoming identity through a playful logo merging a
+              coffee bean and a mango. A refreshing colour palette of teal, cream, and yellow,
+              paired with rounded typography, establishes a friendly and contemporary visual
+              language. The identity is extended across packaging and café merchandise to create a
+              consistent and recognisable brand experience.
+            </p>
+            <p class="font-display branding-software">
+              SOFTWARES: ADOBE ILLUSTRATOR, ADOBE PHOTOSHOP, UNSPLASH (MOCKUPS)
+            </p>
+          </div>
+        </section>
+
+        <!-- SOCIAL MEDIA SECTION -->
+        <section
+          id="section-social-media"
+          aria-label="Social Media — From Scratch"
+          class="bg-fibrous-paper social-section"
+        >
+          <div class="divider-strip-wrap">
+            <img
+              src="./assets/portfolio/lace-divider.webp"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              class="lace-divider-img"
+            />
+          </div>
+
+          <div class="social-inner">
+            <div class="social-banner-wrap">
+              <div class="social-banner">
+                <h2 class="font-display social-banner-title">SOCIAL MEDIA</h2>
+              </div>
+            </div>
+
+            <div class="social-narrative">
+              <h3 class="font-display social-studio-title">From Scratch</h3>
+              <p class="social-copy">
+                <strong>From Scratch</strong> is a <strong>startup design studio</strong> that
+                transforms ideas into meaningful visual experiences. It offers creative solutions
+                across
+                <strong>brand identity, packaging, social media, website design, and UI/UX</strong>.
+                From building brands from the ground up to shaping their digital presence, the
+                studio focuses on thoughtful design, creativity, and strategy to help businesses
+                establish a distinct and memorable identity.
+              </p>
+              <p class="social-copy">
+                During my summer internship, I managed the studio&apos;s social media presence and
+                assisted in designing creative collaterals for various branding and communication
+                projects.
+              </p>
+            </div>
+
+            <!-- 4 Instagram Cards -->
+            <div class="social-grid">
+              <!-- Post 1 -->
+              <article class="ig-card">
+                <div class="ig-card-header">
+                  <div class="ig-user">
+                    <img
+                      src="./assets/portfolio/ig-avatar.png"
+                      alt="fromscratch.in avatar"
+                      loading="lazy"
+                      decoding="async"
+                      class="ig-avatar"
+                    />
+                    <span class="ig-handle">fromscratch.in</span>
+                  </div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ig-more-icon">
+                    <circle cx="12" cy="12" r="1" /><circle cx="12" cy="5" r="1" /><circle cx="12" cy="19" r="1" />
+                  </svg>
+                </div>
+                <div class="ig-art-wrap">
+                  <img
+                    src="./assets/portfolio/ig-post-1.jpg"
+                    alt="Packaging Design — Cylindrical Tubes"
+                    loading="lazy"
+                    decoding="async"
+                    class="ig-art-img"
+                  />
+                </div>
+                <div class="ig-footer">
+                  <div class="ig-actions-left">
+                    <button
+                      type="button"
+                      data-like-post="post-1"
+                      data-post-title="Packaging Design — Cylindrical Tubes"
+                      aria-pressed="true"
+                      aria-label="Unlike Packaging Design — Cylindrical Tubes"
+                      class="ig-icon-btn ig-like-btn"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-heart is-liked">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg">
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                      </svg>
+                    </span>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-svg--send">
+                        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                        <path d="m21.854 2.147-10.94 10.939" />
+                      </svg>
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    data-save-post="post-1"
+                    data-post-title="Packaging Design — Cylindrical Tubes"
+                    aria-pressed="false"
+                    aria-label="Bookmark Packaging Design — Cylindrical Tubes"
+                    class="ig-icon-btn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-bookmark">
+                      <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- Post 2 -->
+              <article class="ig-card">
+                <div class="ig-card-header">
+                  <div class="ig-user">
+                    <img
+                      src="./assets/portfolio/ig-avatar.png"
+                      alt="fromscratch.in avatar"
+                      loading="lazy"
+                      decoding="async"
+                      class="ig-avatar"
+                    />
+                    <span class="ig-handle">fromscratch.in</span>
+                  </div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ig-more-icon">
+                    <circle cx="12" cy="12" r="1" /><circle cx="12" cy="5" r="1" /><circle cx="12" cy="19" r="1" />
+                  </svg>
+                </div>
+                <div class="ig-art-wrap">
+                  <img
+                    src="./assets/portfolio/ig-post-2.png"
+                    alt="We Design From Scratch. Literally."
+                    loading="lazy"
+                    decoding="async"
+                    class="ig-art-img"
+                  />
+                </div>
+                <div class="ig-footer">
+                  <div class="ig-actions-left">
+                    <button
+                      type="button"
+                      data-like-post="post-2"
+                      data-post-title="We Design From Scratch. Literally."
+                      aria-pressed="true"
+                      aria-label="Unlike We Design From Scratch. Literally."
+                      class="ig-icon-btn ig-like-btn"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-heart is-liked">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg">
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                      </svg>
+                    </span>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-svg--send">
+                        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                        <path d="m21.854 2.147-10.94 10.939" />
+                      </svg>
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    data-save-post="post-2"
+                    data-post-title="We Design From Scratch. Literally."
+                    aria-pressed="false"
+                    aria-label="Bookmark We Design From Scratch. Literally."
+                    class="ig-icon-btn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-bookmark">
+                      <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- Post 3 -->
+              <article class="ig-card">
+                <div class="ig-card-header">
+                  <div class="ig-user">
+                    <img
+                      src="./assets/portfolio/ig-avatar.png"
+                      alt="fromscratch.in avatar"
+                      loading="lazy"
+                      decoding="async"
+                      class="ig-avatar"
+                    />
+                    <span class="ig-handle">fromscratch.in</span>
+                  </div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ig-more-icon">
+                    <circle cx="12" cy="12" r="1" /><circle cx="12" cy="5" r="1" /><circle cx="12" cy="19" r="1" />
+                  </svg>
+                </div>
+                <div class="ig-art-wrap">
+                  <img
+                    src="./assets/portfolio/ig-post-3.jpg"
+                    alt="Client Website & UI/UX Showcase"
+                    loading="lazy"
+                    decoding="async"
+                    class="ig-art-img"
+                  />
+                </div>
+                <div class="ig-footer">
+                  <div class="ig-actions-left">
+                    <button
+                      type="button"
+                      data-like-post="post-3"
+                      data-post-title="Client Website & UI/UX Showcase"
+                      aria-pressed="true"
+                      aria-label="Unlike Client Website & UI/UX Showcase"
+                      class="ig-icon-btn ig-like-btn"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-heart is-liked">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg">
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                      </svg>
+                    </span>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-svg--send">
+                        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                        <path d="m21.854 2.147-10.94 10.939" />
+                      </svg>
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    data-save-post="post-3"
+                    data-post-title="Client Website & UI/UX Showcase"
+                    aria-pressed="false"
+                    aria-label="Bookmark Client Website & UI/UX Showcase"
+                    class="ig-icon-btn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-bookmark">
+                      <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- Post 4 -->
+              <article class="ig-card">
+                <div class="ig-card-header">
+                  <div class="ig-user">
+                    <img
+                      src="./assets/portfolio/ig-avatar.png"
+                      alt="fromscratch.in avatar"
+                      loading="lazy"
+                      decoding="async"
+                      class="ig-avatar"
+                    />
+                    <span class="ig-handle">fromscratch.in</span>
+                  </div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ig-more-icon">
+                    <circle cx="12" cy="12" r="1" /><circle cx="12" cy="5" r="1" /><circle cx="12" cy="19" r="1" />
+                  </svg>
+                </div>
+                <div class="ig-art-wrap">
+                  <img
+                    src="./assets/portfolio/ig-post-4.jpg"
+                    alt="Aerial Brand Mark Installation"
+                    loading="lazy"
+                    decoding="async"
+                    class="ig-art-img"
+                  />
+                </div>
+                <div class="ig-footer">
+                  <div class="ig-actions-left">
+                    <button
+                      type="button"
+                      data-like-post="post-4"
+                      data-post-title="Aerial Brand Mark Installation"
+                      aria-pressed="true"
+                      aria-label="Unlike Aerial Brand Mark Installation"
+                      class="ig-icon-btn ig-like-btn"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-heart is-liked">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg">
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                      </svg>
+                    </span>
+                    <span class="ig-icon-static" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-svg--send">
+                        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                        <path d="m21.854 2.147-10.94 10.939" />
+                      </svg>
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    data-save-post="post-4"
+                    data-post-title="Aerial Brand Mark Installation"
+                    aria-pressed="false"
+                    aria-label="Bookmark Aerial Brand Mark Installation"
+                    class="ig-icon-btn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-svg ig-bookmark">
+                      <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- POSTERS SECTION -->
+        <section id="section-posters" aria-label="Posters" class="bg-graph-paper posters-section">
+          <div class="divider-strip-wrap">
+            <img
+              src="./assets/portfolio/spiral-rings.webp"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              class="spiral-rings-img"
+            />
+          </div>
+
+          <div class="posters-inner">
+            <div class="posters-banner-wrap">
+              <div class="posters-banner">
+                <h2 class="font-display posters-banner-title">POSTERS</h2>
+              </div>
+            </div>
+
+            <div class="posters-arc-stage" data-testid="posters-deck">
+              <button
+                type="button"
+                data-open-poster="poster-1"
+                aria-label="Open poster 1 closer view"
+                class="poster-card poster-card-1"
+                style="--px: 17.0%; --py: 73.5%; --pw: 20.3%; --tilt: -63deg; --base-z: 1"
+              >
+                <img
+                  src="./assets/portfolio/poster-1.jpg"
+                  alt="Graphic design poster 1"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  class="poster-card-img"
+                />
+              </button>
+              <button
+                type="button"
+                data-open-poster="poster-2"
+                aria-label="Open poster 2 closer view"
+                class="poster-card poster-card-2"
+                style="--px: 27.8%; --py: 45.2%; --pw: 20.3%; --tilt: -47deg; --base-z: 2"
+              >
+                <img
+                  src="./assets/portfolio/poster-2.jpg"
+                  alt="Graphic design poster 2"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  class="poster-card-img"
+                />
+              </button>
+              <button
+                type="button"
+                data-open-poster="poster-3"
+                aria-label="Open poster 3 closer view"
+                class="poster-card poster-card-3"
+                style="--px: 42.7%; --py: 31.9%; --pw: 20.3%; --tilt: -12deg; --base-z: 3"
+              >
+                <img
+                  src="./assets/portfolio/poster-3.jpg"
+                  alt="Graphic design poster 3"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  class="poster-card-img"
+                />
+              </button>
+              <button
+                type="button"
+                data-open-poster="poster-4"
+                aria-label="Open poster 4 closer view"
+                class="poster-card poster-card-4"
+                style="--px: 61.2%; --py: 32.4%; --pw: 20.3%; --tilt: 6deg; --base-z: 4"
+              >
+                <img
+                  src="./assets/portfolio/poster-4.jpg"
+                  alt="Graphic design poster 4"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  class="poster-card-img"
+                />
+              </button>
+              <button
+                type="button"
+                data-open-poster="poster-5"
+                aria-label="Open poster 5 closer view"
+                class="poster-card poster-card-5"
+                style="--px: 73.3%; --py: 48.5%; --pw: 20.3%; --tilt: 44deg; --base-z: 5"
+              >
+                <img
+                  src="./assets/portfolio/poster-5.jpg"
+                  alt="Graphic design poster 5"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  class="poster-card-img"
+                />
+              </button>
+              <button
+                type="button"
+                data-open-poster="poster-6"
+                aria-label="Open poster 6 closer view"
+                class="poster-card poster-card-6"
+                style="--px: 83.2%; --py: 74.5%; --pw: 20.3%; --tilt: 68deg; --base-z: 6"
+              >
+                <img
+                  src="./assets/portfolio/poster-6.jpg"
+                  alt="Graphic design poster 6"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  class="poster-card-img"
+                />
+              </button>
+            </div>
+
+            <div class="posters-caption-wrap">
+              <p class="font-display posters-caption-line1">
+                These posters are designed using softwares like
+              </p>
+              <p class="font-display posters-caption-line2">
+                ADOBE PHOTOSHOP &amp; ADOBE ILLUSTRATOR
+              </p>
+            </div>
+          </div>
+
+          <!-- Poster Modal -->
+          <div
+            id="poster-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Poster preview"
+            class="modal-backdrop modal-backdrop--darker"
+            hidden
+          >
+            <div class="poster-modal-card">
+              <div class="poster-modal-header">
+                <div class="poster-modal-meta">
+                  <p id="poster-modal-software" class="font-display poster-modal-software">
+                    SOFTWARE: ADOBE PHOTOSHOP
+                  </p>
+                  <a
+                    id="poster-modal-link"
+                    href="https://pin.it/4qujgGVhh"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="View other works"
+                    title="View other works"
+                    class="poster-modal-pinterest-link"
+                  >
+                    View other works
+                  </a>
+                </div>
+                <button
+                  id="poster-modal-close"
+                  type="button"
+                  aria-label="Close poster details"
+                  class="modal-close-btn"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="modal-close-icon">
+                    <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+                  </svg>
+                </button>
+              </div>
+              <img
+                id="poster-modal-img"
+                src="./assets/portfolio/poster-1.jpg"
+                alt="View other works"
+                decoding="async"
+                class="poster-modal-img"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="section-experience" aria-label="Experience" class="bg-wood-light experience-section">
+          <div class="experience-inner">
+            <img
+              src="./assets/portfolio/binder-clip.png"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              class="binder-clip-img"
+            />
+
+            <div class="exp-banner-wrap">
+              <div class="exp-banner">
+                <h2 class="font-display exp-banner-title">EXPERIENCE</h2>
+              </div>
+            </div>
+
+            <div class="exp-board">
+              <div class="exp-grid-top">
+                <article class="exp-card">
+                  <span class="font-display exp-num">1</span>
+                  <div class="exp-card-body">
+                    <h3 class="font-display exp-company">MARKETING MOJITO</h3>
+                    <p class="exp-detail">ROLE: Graphic Designer</p>
+                    <p class="exp-detail">DURATION: 6 months</p>
+                  </div>
+                </article>
+
+                <article class="exp-card">
+                  <span class="font-display exp-num">2</span>
+                  <div class="exp-card-body">
+                    <h3 class="font-display exp-company">INSYBLE TECH</h3>
+                    <p class="exp-detail">ROLE: Graphic Designer</p>
+                    <p class="exp-detail">DURATION: 3 months</p>
+                  </div>
+                </article>
+              </div>
+
+              <div class="exp-grid-bottom">
+                <article class="exp-card exp-card--bottom">
+                  <span class="font-display exp-num">3</span>
+                  <div class="exp-card-body">
+                    <h3 class="font-display exp-company">FROM SCRATCH</h3>
+                    <p class="exp-detail">ROLE: Social Media Manager</p>
+                    <p class="exp-detail">DURATION: 2 months</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <footer id="section-contact" aria-label="Contact Me" class="bg-polka-blush contact-section">
+          <div class="contact-frame">
+            <div class="contact-scallop-overlay" aria-hidden="true"></div>
+
+            <div class="contact-grid">
+              <div class="contact-phone-wrap">
+                <img
+                  src="./assets/portfolio/rotary-phone.webp"
+                  alt="Vintage burgundy telephone handset with Instagram, WhatsApp, Pinterest, and Gmail icons"
+                  loading="lazy"
+                  decoding="async"
+                  class="contact-phone-img"
+                />
+                <a
+                  href="https://www.instagram.com/rajvi.hiremath/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Instagram @rajvi.hiremath"
+                  class="phone-bubble-link phone-bubble-link--ig"
+                  style="left: 75.88%; top: 35.54%; width: 40%"
+                >
+                  <span class="phone-bubble-badge phone-bubble-badge--ig" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" class="phone-bubble-svg">
+                      <defs>
+                        <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                          <stop offset="0%" stop-color="#feda75" />
+                          <stop offset="30%" stop-color="#fa7e1e" />
+                          <stop offset="60%" stop-color="#d62976" />
+                          <stop offset="85%" stop-color="#962fbf" />
+                          <stop offset="100%" stop-color="#4f5bd5" />
+                        </linearGradient>
+                      </defs>
+                      <circle cx="24" cy="24" r="22" fill="url(#igGrad)" stroke="#ffffff" stroke-width="2.5" />
+                      <rect x="13" y="13" width="22" height="22" rx="6" fill="none" stroke="#ffffff" stroke-width="2.6" />
+                      <circle cx="24" cy="24" r="5.2" fill="none" stroke="#ffffff" stroke-width="2.6" />
+                      <circle cx="30.5" cy="17.5" r="1.6" fill="#ffffff" />
+                    </svg>
+                  </span>
+                </a>
+                <a
+                  href="https://wa.me/917338677972"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="WhatsApp +91 7338677972"
+                  class="phone-bubble-link phone-bubble-link--wa"
+                  style="left: 60.88%; top: 43.05%; width: 27.65%"
+                >
+                  <span class="phone-bubble-badge phone-bubble-badge--wa" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" class="phone-bubble-svg">
+                      <circle cx="24" cy="24" r="22" fill="#25d366" stroke="#ffffff" stroke-width="2.8" />
+                      <path
+                        d="M24 12.5c-6.35 0-11.5 5.15-11.5 11.5 0 2.07.55 4.02 1.52 5.71L12.6 35.4l5.85-1.53A11.44 11.44 0 0 0 24 35.5c6.35 0 11.5-5.15 11.5-11.5S30.35 12.5 24 12.5z"
+                        fill="none"
+                        stroke="#ffffff"
+                        stroke-width="2.4"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M19.9 18.8c-.32-.7-.65-.72-.96-.73h-.82c-.28 0-.74.1-1.13.53-.39.42-1.48 1.44-1.48 3.51s1.51 4.08 1.72 4.36c.21.28 2.91 4.66 7.19 6.35 3.55 1.4 4.27 1.12 5.04 1.05.77-.07 2.48-1.01 2.83-1.99.35-.98.35-1.82.25-2-.11-.17-.39-.28-.81-.49s-2.48-1.22-2.86-1.36c-.39-.14-.67-.21-.95.21-.28.42-1.09 1.36-1.34 1.64-.24.28-.49.31-.91.1-.42-.21-1.78-.66-3.39-2.09-1.25-1.12-2.1-2.5-2.34-2.92-.25-.42-.03-.65.18-.86.19-.19.42-.49.63-.74.21-.25.28-.42.42-.7.14-.28.07-.53-.03-.74-.11-.21-.93-2.29-1.29-3.13z"
+                        fill="#ffffff"
+                      />
+                    </svg>
+                  </span>
+                </a>
+                <a
+                  href="https://pin.it/4qujgGVhh"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Pinterest profile"
+                  class="phone-bubble-link phone-bubble-link--pin"
+                  style="left: 31.47%; top: 86.55%; width: 22.94%"
+                >
+                  <span class="phone-bubble-badge phone-bubble-badge--pin" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" class="phone-bubble-svg">
+                      <circle cx="24" cy="24" r="22" fill="#e60023" stroke="#ffffff" stroke-width="2.8" />
+                      <path
+                        d="M24.4 13c-6.4 0-10.4 4.3-10.4 9.1 0 2.2 1.2 4.9 3.1 5.8.3.1.5 0 .6-.3l.4-1.6c.1-.3 0-.4-.2-.7-.6-.7-1-1.9-1-3.1 0-3.5 2.7-6.8 7.1-6.8 3.9 0 6.6 2.5 6.6 6.2 0 4.1-2.1 7.1-4.9 7.1-1.5 0-2.7-1.2-2.3-2.8.4-1.8 1.3-3.8 1.3-5.1 0-1.2-.6-2.2-2-2.2-1.6 0-2.9 1.6-2.9 3.8 0 1.4.5 2.3.5 2.3l-1.9 8.1c-.5 2.1-.1 4.7 0 5 .1.2.3.2.4.1.2-.3 2.1-3.1 2.7-5.3l1.1-4.1c.6 1.1 2.3 2 4.1 2 5.4 0 9.1-4.9 9.1-11.2 0-5.4-4.7-9.4-11-9.4z"
+                        fill="#ffffff"
+                      />
+                    </svg>
+                  </span>
+                </a>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=raajvihiremath@gmail.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Write email in Gmail to raajvihiremath@gmail.com"
+                  class="phone-bubble-link phone-bubble-link--gm"
+                  style="left: 57.35%; top: 91.26%; width: 34.71%"
+                >
+                  <span class="phone-bubble-badge phone-bubble-badge--gm" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" class="phone-bubble-svg">
+                      <circle cx="24" cy="24" r="22" fill="#ffffff" stroke="#ffffff" stroke-width="2" />
+                      <path fill="#4285f4" d="M13.5 31.5h3.8v-9.2l-5.4-4v11.6c0 .9.7 1.6 1.6 1.6z" />
+                      <path fill="#34a853" d="M30.7 31.5h3.8c.9 0 1.6-.7 1.6-1.6V18.3l-5.4 4v9.2z" />
+                      <path fill="#fbbc04" d="M30.7 15.8v6.5l5.4-4v-2.1c0-2-2.3-3.1-3.8-1.9l-1.6 1.5z" />
+                      <path fill="#ea4335" d="M17.3 22.3v-6.5L24 21l6.7-5.2v6.5L24 27.5l-6.7-5.2z" />
+                      <path fill="#c5221f" d="M11.9 16.2v2.1l5.4 4v-6.5l-1.6-1.5c-1.5-1.2-3.8-.1-3.8 1.9z" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+
+              <div class="contact-heading-wrap">
+                <h2 class="font-display contact-heading">CONTACT ME!</h2>
+              </div>
+
+              <div class="contact-strips-col">
+                <a
+                  href="tel:+917338677972"
+                  class="font-display contact-strip-link tilt-phone strip-offset-0"
+                >
+                  Phone: +91 7338677972
+                </a>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=raajvihiremath@gmail.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="font-display contact-strip-link tilt-gmail strip-offset-1"
+                >
+                  Gmail: raajvihiremath@gmail.com
+                </a>
+                <a
+                  href="https://www.instagram.com/rajvi.hiremath/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="font-display contact-strip-link tilt-instagram strip-offset-2"
+                >
+                  Instagram: @rajvi.hiremath
+                </a>
+                <a
+                  href="https://pin.it/4qujgGVhh"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="font-display contact-strip-link tilt-pinterest strip-offset-3"
+                >
+                  Pinterest: https://pin.it/4qujgGVhh
+                </a>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>

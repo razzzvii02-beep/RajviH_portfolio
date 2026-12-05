@@ -1,0 +1,13 @@
+{
+  "name": "rajvi-hiremath-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs",
+    "clean": "rm -rf dist",
+    "lint": "node --check navigation.js && node --check script.js"
+  }
+}
